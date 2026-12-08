@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My HashMap</title>
+  <style>
+    body { font-family: sans-serif; background: #111; color: #fff; padding: 30px; }
+    h1 { color: #ffd700; }
+    pre { background: #222; padding: 20px; border-radius: 10px; font-size: 16px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>🔥 My HashMap Works!</h1>
+  <p>Here is what my HashMap printed:</p>
+  <pre id="output"></pre>
+
+  <script>
+    const output = document.getElementById('output');
+    const oldLog = console.log;
+    console.log = function(...args) {
+      oldLog(...args);
+      output.textContent += args.join(' ') + '\n\n';
+    };
+  </script>
+  <script src="hashmap.js"></script>
+</body>
+</html>
